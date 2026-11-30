@@ -64,7 +64,7 @@ LangChain · OpenAI API · vLLM · Ollama · spaCy · YOLO · DuckDB · MLflow �
 
 <img src="1nthendd/assets/divider.svg" width="100%" alt=""/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=1nthendd&custom_title=PHANTOM+THIEVES+%2F+ACTIVITY&bg_color=0a0a0a&color=fff2df&line=e60012&point=fff2df&area=true&area_color=b00010&hide_border=true&title_color=e60012" width="100%" alt="Phantom Thieves activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=1nthendd&custom_title=PHANTOM%20THIEVES%20%2F%20ACTIVITY&bg_color=0a0a0a&color=fff2df&line=e60012&point=fff2df&area=true&area_color=b00010&hide_border=true&title_color=e60012" width="100%" alt="Phantom Thieves activity graph"/>
 
 </div>
 
