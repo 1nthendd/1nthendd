@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="1nthendd/assets/header.svg" width="100%" alt="MAKHMUD — Computer Engineering, AI track"/>
+<img src="1nthendd/assets/header.svg" width="100%" alt="JOKER — Computer Engineering, AI track"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1200&color=E60012&center=true&vCenter=true&width=700&lines=Turning+ML+theory+into+shipped+systems;Currently+deep+in+Transformers+%26+LLMs;Reading+the+paper+before+the+tutorial" alt="Typing SVG"/>
 
