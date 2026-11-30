@@ -4,7 +4,7 @@
 .t{font-family:'Trebuchet MS','Segoe UI',Arial,sans-serif;font-weight:700}</style>
 <rect width="900" height="400" fill="#0a0a0a"/>
 <polygon points="0,0 560,0 520,84 0,84" fill="#e60012"/><polygon points="0,0 560,0 520,84 0,84" fill="url(#d)"/>
-<text class="f" x="44" y="72" font-size="64" fill="#000">STATUS</text><text class="f" x="40" y="68" font-size="64" fill="#fff">STATUS</text>
+<text class="f" x="44" y="72" font-size="64" fill="#000">TECH SKILLS</text><text class="f" x="40" y="68" font-size="64" fill="#fff">TECH SKILLS</text>
 <polygon points="600,24 880,24 868,60 588,60" fill="#fff"/><text class="t" x="612" y="48" font-size="16" fill="#000">ENGINEER PARAMETERS</text>
 <clipPath id="c0"><rect x="280" y="116" height="32" width="0"><animate attributeName="width" values="0;473.333;473.333" keyTimes="0;0.12;1" dur="7s" begin="0s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1"/></rect></clipPath>
 <text class="f" x="50" y="141" font-size="22" fill="#fff">PYTHON</text><polygon points="300,118 810,118 800,144 290,144" fill="#1c1c1c" stroke="#fff" stroke-width="1.5"/><g clip-path="url(#c0)"><polygon points="300,118 810,118 800,144 290,144" fill="#e60012"/></g><text class="f" x="826" y="141" font-size="22" fill="#e60012">LV 8</text>
@@ -18,4 +18,4 @@
 <text class="f" x="50" y="317" font-size="22" fill="#fff">SQL / DATA</text><polygon points="300,294 810,294 800,320 290,320" fill="#1c1c1c" stroke="#fff" stroke-width="1.5"/><g clip-path="url(#c4)"><polygon points="300,294 810,294 800,320 290,320" fill="#e60012"/></g><text class="f" x="826" y="317" font-size="22" fill="#e60012">LV 5</text>
 <clipPath id="c5"><rect x="280" y="336" height="32" width="0"><animate attributeName="width" values="0;190;190" keyTimes="0;0.12;1" dur="7s" begin="1s" repeatCount="indefinite" calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1"/></rect></clipPath>
 <text class="f" x="50" y="361" font-size="22" fill="#fff">TRANSFORMERS</text><polygon points="300,338 810,338 800,364 290,364" fill="#1c1c1c" stroke="#fff" stroke-width="1.5"/><g clip-path="url(#c5)"><polygon points="300,338 810,338 800,364 290,364" fill="#e60012"/><polygon points="300,338 810,338 800,364 290,364" fill="url(#s)"/></g><text class="f" x="826" y="361" font-size="22" fill="#e60012">LV 3</text>
-<text class="t" x="50" y="388" font-size="13" fill="#888">// striped bar = in progress · levels are self-assessed</text></svg>
+<text class="t" x="50" y="388" font-size="13" fill="#888"></text></svg>
