@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="MAKHMUD — Computer Engineering, AI track"/>
+<img src="1nthendd/assets/header.svg" width="100%" alt="MAKHMUD — Computer Engineering, AI track"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1200&color=E60012&center=true&vCenter=true&width=700&lines=Turning+ML+theory+into+shipped+systems;Currently+deep+in+Transformers+%26+LLMs;Reading+the+paper+before+the+tutorial" alt="Typing SVG"/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="1nthendd/assets/divider.svg" width="100%" alt=""/>
 
 </div>
 
@@ -32,7 +32,7 @@ practicing →  clean, reproducible experiment structure
 
 <div align="center">
 
-<img src="assets/status.svg" width="100%" alt="Skill levels: Python, PyTorch, scikit-learn, SQL, Transformers, MLOps"/>
+<img src="1nthendd/assets/status.svg" width="100%" alt="Skill levels: Python, PyTorch, scikit-learn, SQL, Transformers, MLOps"/>
 
 <br/>
 
@@ -60,9 +60,9 @@ LangChain · OpenAI API · vLLM · Ollama · spaCy · YOLO · DuckDB · MLflow �
 
 <div align="center">
 
-<img src="assets/quests.svg" width="100%" alt="Active quests: ML projects, LLM apps, CV/NLP, research notes"/>
+<img src="1nthendd/assets/quests.svg" width="100%" alt="Active quests: ML projects, LLM apps, CV/NLP, research notes"/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="1nthendd/assets/divider.svg" width="100%" alt=""/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=1nthendd&bg_color=0a0a0a&color=ffffff&line=e60012&point=ffffff&area=true&area_color=e60012&hide_border=true&title_color=e60012" width="100%" alt="Activity graph"/>
 
