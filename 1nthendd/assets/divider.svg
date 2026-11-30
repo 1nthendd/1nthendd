@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="divider">
+<style>.f{font-family:Impact,'Arial Black','Haettenschweiler',sans-serif;font-style:italic}
+.t{font-family:'Trebuchet MS','Segoe UI',Arial,sans-serif;font-weight:700}</style>
+<rect width="900" height="56" fill="#0a0a0a"/>
+<polygon points="0,6 900,0 900,50 0,56" fill="#e60012"/>
+<polygon points="0,2 900,-4 900,0 0,6" fill="#fff"/>
+<text class="f" x="0" y="37" font-size="24" fill="#fff" stroke="#000" stroke-width="3" paint-order="stroke" textLength="1800" lengthAdjust="spacingAndGlyphs">PHANTOM PROFILE /// NOW LOADING /// PHANTOM PROFILE /// NOW LOADING /// PHANTOM PROFILE /// NOW LOADING /// PHANTOM PROFILE /// NOW LOADING /// <animateTransform attributeName="transform" type="translate" from="0 0" to="-450 0" dur="7s" repeatCount="indefinite"/></text>
+</svg>
